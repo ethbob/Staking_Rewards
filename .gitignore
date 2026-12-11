@@ -1,0 +1,12 @@
+# Foundry build output
+out/
+cache/
+broadcast/*/31337/
+
+# Coverage
+lcov.info
+coverage/
+
+# Secrets — never commit keys or RPC URLs with API keys
+.env
+.idea/
