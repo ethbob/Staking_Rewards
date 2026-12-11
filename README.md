@@ -1,6 +1,6 @@
 # StakingRewards — Synthetix-style ERC-20 staking
 
-[![Tests](https://github.com/ethbob/Staking-Rewards/actions/workflows/test.yml/badge.svg)](https://github.com/ethbob/Staking-Rewards/actions/workflows/test.yml)
+[![Tests](https://github.com/ethbob/Staking_Rewards/actions/workflows/test.yml/badge.svg)](https://github.com/ethbob/Staking_Rewards/actions/workflows/test.yml)
 ![Solidity](https://img.shields.io/badge/Solidity-0.8.24-363636?logo=solidity)
 ![Foundry](https://img.shields.io/badge/Built%20with-Foundry-FFDB1C)
 ![Coverage](https://img.shields.io/badge/coverage-100%25-brightgreen)
@@ -87,8 +87,8 @@ State is deliberately small: two immutable tokens, five reward variables (`perio
 ```bash
 curl -L https://foundry.paradigm.xyz | bash && foundryup
 
-git clone --recursive https://github.com/ethbob/Staking-Rewards.git
-cd Staking-Rewards
+git clone --recursive https://github.com/ethbob/Staking_Rewards.git
+cd Staking_Rewards
 forge build
 forge test -vv
 forge coverage --no-match-coverage "(script|test)"
